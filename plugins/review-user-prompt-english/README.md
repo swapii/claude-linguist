@@ -4,6 +4,8 @@ A Claude Code plugin that automatically reviews every user message for English m
 
 Designed for non-native English speakers who want passive, low-friction practice while working with Claude on real tasks.
 
+![Demo](skills/review-user-prompt-english/demo.gif)
+
 
 
 ## What it does

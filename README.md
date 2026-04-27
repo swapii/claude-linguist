@@ -8,6 +8,8 @@ A Claude Code plugin marketplace with plugins for improving English, Spanish, or
 
 ### [`review-user-prompt-english`](plugins/review-user-prompt-english)
 
+![Demo](plugins/review-user-prompt-english/skills/review-user-prompt-english/demo.gif)
+
 Reviews every user message for English correctness.
 
 When Claude detects grammar, spelling, punctuation, article, preposition, tense, or word-choice mistakes, it returns a structured review that highlights each mistake, shows the corrected version, and explains the underlying rule with surrounding context.

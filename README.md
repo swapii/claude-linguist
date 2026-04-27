@@ -4,6 +4,17 @@ A Claude Code plugin marketplace with plugins for improving English, Spanish, or
 
 
 
+## Installation
+
+In Claude Code, add this marketplace and install a plugin:
+
+```
+/plugin marketplace add swapii/claude-linguist
+/plugin install review-user-prompt-english@claude-linguist
+```
+
+
+
 ## Plugins
 
 ### [`review-user-prompt-english`](plugins/review-user-prompt-english)

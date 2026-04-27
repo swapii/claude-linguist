@@ -1,0 +1,11 @@
+{
+  "name": "claude-linguist",
+  "owner": {
+    "name": "Pavel Savinov",
+    "email": "swapii@gmail.com"
+  },
+  "metadata": {
+    "description": "Claude Code plugins with skills for improving English, Spanish, and other languages"
+  },
+  "plugins": []
+}

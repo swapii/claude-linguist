@@ -1,0 +1,9 @@
+{
+  "name": "review-user-prompt-english",
+  "description": "Automatically reviews every user message for English grammar, spelling, punctuation, and word-choice mistakes, showing a short correction tip at the top of Claude's response.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pavel Savinov",
+    "email": "swapii@gmail.com"
+  }
+}

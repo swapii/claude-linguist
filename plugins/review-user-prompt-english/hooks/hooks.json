@@ -1,0 +1,16 @@
+{
+  "description": "On every user message, inject a reminder telling Claude to invoke the review-user-prompt-english skill. Necessary because description-based skill selection is not reliable for always-on behaviors.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"UserPromptSubmit\",\"additionalContext\":\"Use the review-user-prompt-english skill to check the user message for English mistakes. Invoke the Skill tool with skill: review-user-prompt-english.\"}}'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

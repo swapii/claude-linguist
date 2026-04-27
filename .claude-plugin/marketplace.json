@@ -7,5 +7,12 @@
   "metadata": {
     "description": "Claude Code plugins with skills for improving English, Spanish, and other languages"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "review-user-prompt-english",
+      "source": "./plugins/review-user-prompt-english",
+      "description": "Automatically reviews every user message for English mistakes and shows a short correction tip at the top of Claude's response.",
+      "category": "productivity"
+    }
+  ]
 }

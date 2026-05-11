@@ -56,3 +56,19 @@ _the fixed collocation is **"depend on"** — never **"depend of"** or **"depend
 
 ──────────────────────────────────
 ````
+
+### [`review-user-prompts-history-english`](plugins/review-user-prompts-history-english)
+
+Sibling to `review-user-prompt-english`, but for *patterns* instead of single messages.
+
+When invoked, this plugin walks every Claude Code session file under `~/.claude/projects/*/`, extracts every prompt the user actually typed (filtering out tool replies, hook injections, slash-command metadata, and other system noise), re-reviews each one for English mistakes, and aggregates the findings by underlying grammatical rule — so the user sees which rules they break most often, with diff examples drawn from their own writing.
+
+Default window is the last 30 days; pass `7d`, `2w`, or `all` to the slash command to change it.
+
+Three output modes, picked from context: an inline rule-grouped report (default), a Markdown file saved to a notes vault, or a personalized English learning plan with drills tied to the user's actual mistakes.
+
+Run it with:
+
+```
+/review-user-prompts-history-english:review-user-prompts-history
+```

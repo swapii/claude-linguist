@@ -13,6 +13,12 @@
       "source": "./plugins/review-user-prompt-english",
       "description": "Automatically reviews every user message for English mistakes and shows a short correction tip at the top of Claude's response.",
       "category": "productivity"
+    },
+    {
+      "name": "review-user-prompts-history-english",
+      "source": "./plugins/review-user-prompts-history-english",
+      "description": "Reviews the user's past Claude Code prompts across all projects and produces a rule-grouped English mistakes report or a personalized learning plan.",
+      "category": "productivity"
     }
   ]
 }
